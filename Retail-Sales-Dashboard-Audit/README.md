@@ -50,7 +50,7 @@ Instead, blanks were treated as unknown. A `Cost_Missing` flag and a `Revenue_Co
 | File | Description |
 |------|-------------|
 | [`DSNxOthello_Project.xlsx`](DSNxOthello_Project.xlsx) | Full workbook containing the corrected dashboard and supporting analysis sheets. |
-| [`Data_Analytics_Track_Submission_Form.md`](Data_Analytics_Track_Submission_Form.md) | Completed submission sheet: data-cleaning review, verdict on each management claim, and final analysis answers. |
+| [`Data_Analytics_Track_Submission_Form.md`](Data_Analytics_Track_Submission_Form.md) or [`Data_Analytics_Track_Submission_Form.docx`](Data_Analytics_Track_Submission_Form.docx) | Completed submission sheet: data-cleaning review, verdict on each management claim, and final analysis answers. |
 | [`1_overview.png`](1_overview.png) | Corrected dashboard overview. |
 
 ---
