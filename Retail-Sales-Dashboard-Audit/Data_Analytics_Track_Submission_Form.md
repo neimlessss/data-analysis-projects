@@ -180,7 +180,7 @@ Insert a clear snapshot of your corrected dashboard below. The dashboard may be 
 
 **Explanation / evidence**
 
-*Revenue moved from ₦47,500,870 to ₦46,679,725 (−₦821,145, or 1.76%), made up of −₦1,130,900 for duplicates and \+₦309,755 for corrected revenue rows. Profit was affected far more. Removing ₦2,747,625 of revenue that had been counted as pure profit cut the overall margin from 35.45% to 31.41%. Abuja's profit fell 64% (₦3,208,300 to ₦1,143,375), and it went from the highest margin (48.00%) to the lowest (24.75%).*
+*Revenue moved from ₦47,500,870 to ₦46,679,725 (−₦821,145, or 1.73%), made up of −₦1,130,900 for duplicates and \+₦309,755 for corrected revenue rows. Profit was affected far more. Removing ₦2,747,625 of revenue that had been counted as pure profit cut the overall margin from 35.45% to 31.41%. Abuja's profit fell 64% (₦3,208,300 to ₦1,143,375), and it went from the highest margin (48.00%) to the lowest (24.75%).*
 
 **3\. If management had acted on the original dashboard, what decision could have created the greatest business risk?**
 
