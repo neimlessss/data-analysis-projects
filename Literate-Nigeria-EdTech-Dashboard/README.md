@@ -1,6 +1,6 @@
 # Literate Nigeria — EdTech Performance Dashboard
 
-What started as a 9-row course exercise, rebuilt into a 1,200+ row relational model spanning 19 courses — and used to trace a consistent volume-vs-value split running from category all the way down to individual course and instructor.
+A Power BI report that started as a 9-row course exercise — rebuilt into a 1,200+ row relational model spanning 19 courses, and used to trace a consistent volume-vs-value split running from category all the way down to individual course and instructor.
 
 **Tool(s):** Power BI &nbsp;·&nbsp; **Type:** Course Project — Extended (see below) &nbsp;·&nbsp; **Dataset:** Simulated, expanded from original course dataset
 
@@ -44,7 +44,7 @@ The dataset is structured as a star schema:
 1. **Technology leads on both volume and value.** It's the top category by total revenue (₦4.545M) *and* the most efficient, earning the most per enrollment (₦1,177) of any category.
 2. **Creative's revenue comes from volume, not pricing.** It's the #2 category by total revenue (₦2.70M), but has the lowest revenue-per-enrollment of any category (₦812) — its scale comes from enrollment count, not premium pricing.
 3. **A consistent pricing tier runs from category level down to individual courses.** Advanced-level courses earn ~72% more per enrollment than Beginner courses (₦1,465 vs. ₦851), while drawing far fewer students (721 vs. 7,769 enrollments). The same pattern repeats at the course level: Cloud Computing (Advanced) has both the highest per-enrollment value of any single course (₦1,800) and the lowest enrollment count (318, last of 19); Content Creation (Beginner) is the mirror image — highest enrollment of any course (1,223) at one of the lowest per-enrollment values (₦750).
-4. **The platform's peak month wasn't driven by one category.** May's revenue spike (₦2.63M) was broad-based — nearly every category grew, led by Design (+50%) and Creative (+23%), while Technology grew only modestly (+2.8%). June's pullback (₦2.13M) was equally broad, with every category declining.
+4. **The platform's peak month wasn't driven by one category.** May's revenue spike (₦2.63M) was broad-based — every category grew, led by Design (+50%) and Finance (+29%), while Technology grew only modestly (+2.8%). June's pullback (₦2.13M) was equally broad, with every category declining.
 5. **Instructor performance mirrors course performance.** Seun Adesanya (AI & Prompt Eng) generated the most total revenue (₦1,158,000); Taiwo Bakare (Cloud Computing) generated the most per enrollment (₦1,800) despite teaching the smallest class.
 
 Together, these point to deliberate, correctly-functioning price tiering rather than pricing errors — Technology and Advanced-level courses are capturing more value per student by design, not by accident. The one open question is the May–June swing: since it moved almost every category in the same direction at the same time, it's more likely a platform-wide event (a promotion, a cohort start date) than something specific to any single course — worth checking against enrollment dates or marketing records rather than treating as solved.
@@ -97,8 +97,8 @@ Together, these point to deliberate, correctly-functioning price tiering rather 
 
 ## How to View
 
-Download `literate_nigeria_project_upgraded.pbix` and open it in Power BI Desktop (free at [`microsoft.com/powerbi`](https://www.microsoft.com/en-us/power-platform/products/power-bi/desktop)) — this is necessary to see the underlying DAX measures, not just the screenshots.
+Download `literate_nigeria_project_upgraded.pbix` and open it in Power BI Desktop (free at [microsoft.com/powerbi](https://www.microsoft.com/en-us/power-platform/products/power-bi/desktop)) — this is necessary to see the underlying DAX measures, not just the screenshots.
 
 ---
 
-*This project is based on the "Data Analytics" course offered via Literate Nigeria, in partnership with Talentcroft. Dataset is simulated and modelled after Literate Nigeria's actual course offerings — Literate Nigeria itself is a real organisation based in Lagos, Nigeria — [`literatenigeria.com`](https://literatenigeria.com). The star schema, DAX measures, and 3-page report are original extensions beyond the guided 9-row exercise.*
+*Dataset is simulated and modelled after Literate Nigeria's actual course offerings, substantially expanded from the original 9-row course exercise for portfolio purposes. Literate Nigeria is a real organisation based in Lagos, Nigeria — [literatenigeria.com](https://literatenigeria.com).*
